@@ -12088,9 +12088,47 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 2,
+          "combo": 385
+        },
+        "nm": {
+          "level": 4,
+          "combo": 761
+        },
         "hd": {
           "level": 7,
-          "combo": 1349
+          "combo": 1338
+        }
+      },
+      {
+        "mode": "5K",
+        "ez": {
+          "level": 2,
+          "combo": 385
+        },
+        "nm": {
+          "level": 4,
+          "combo": 761
+        },
+        "hd": {
+          "level": 7,
+          "combo": 1341
+        }
+      },
+      {
+        "mode": "6K",
+        "ez": {
+          "level": 2,
+          "combo": 385
+        },
+        "nm": {
+          "level": 4,
+          "combo": 761
+        },
+        "hd": {
+          "level": 7,
+          "combo": 1346
         }
       }
     ],
@@ -12291,11 +12329,11 @@
   },
   {
     "id": 443,
-    "name": "Onus Regulus",
+    "name": "Onus Rēgulus",
     "artist": "Ludicin",
     "album": "心愿点歌台Vol.3",
     "albumId": "68",
-    "bpm": 300.727,
+    "bpm": 300.0,
     "duration": "03:27",
     "charters": [
       "风翎"
@@ -12430,7 +12468,7 @@
     "charts": [
       {
         "mode": "5K",
-        "nm": {
+        "hd": {
           "level": 7,
           "combo": 1522
         }
@@ -12739,7 +12777,7 @@
     "charts": [
       {
         "mode": "5K",
-        "nm": {
+        "hd": {
           "level": 10,
           "combo": 1944
         }
@@ -13726,7 +13764,7 @@
         }
       }
     ],
-    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/489.jpg?v=92e247dab92992de"
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/489.png?v=9960712bd7cc8682"
   },
   {
     "id": 490,
