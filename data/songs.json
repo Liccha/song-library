@@ -12695,8 +12695,8 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 9,
-          "combo": 1636
+          "level": 11,
+          "combo": 1626
         }
       }
     ],
@@ -14108,18 +14108,26 @@
   },
   {
     "id": 506,
-    "name": "霓虹脉冲 (Signal)",
+    "name": "霓虹脉冲 (Signal feat. Such)",
     "artist": "rejection/Such",
     "album": "动感节拍Vol.5",
     "albumId": "79",
     "bpm": 175.0,
-    "duration": "02:02",
+    "duration": "02:08",
     "charters": [
-      "泡沫奶茶"
+      "泡沫奶茶、Bassor"
     ],
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 5,
+          "combo": 651
+        },
+        "nm": {
+          "level": 8,
+          "combo": 1143
+        },
         "hd": {
           "level": 11,
           "combo": 1556
@@ -15431,7 +15439,7 @@
   },
   {
     "id": 549,
-    "name": "conflict",
+    "name": "Conflict",
     "artist": "siromaru/Cranky",
     "album": "超级电子乐Vol.2",
     "albumId": "87",
@@ -15450,7 +15458,7 @@
         }
       }
     ],
-    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/549.jpg?v=22ab65278ae404cd"
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/549.png?v=8eccab72832e89cf"
   },
   {
     "id": 550,
@@ -15584,7 +15592,7 @@
     ],
     "charts": [
       {
-        "mode": "5K",
+        "mode": "4K",
         "hd": {
           "level": 8,
           "combo": 1537
@@ -16193,7 +16201,7 @@
     "charts": [
       {
         "mode": "4K",
-        "hd": {
+        "mx": {
           "level": 14,
           "combo": 1299
         }
@@ -17059,7 +17067,7 @@
   },
   {
     "id": 613,
-    "name": "Grin",
+    "name": "会心一笑(Grin)",
     "artist": "HyuN",
     "album": "琴焰烈潮Vol.1",
     "albumId": "97",
@@ -27734,7 +27742,7 @@
           "combo": 1118
         },
         "hd": {
-          "level": 11,
+          "level": 10,
           "combo": 1340
         }
       }
