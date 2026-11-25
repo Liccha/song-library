@@ -1321,8 +1321,8 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 13,
-          "combo": 2402
+          "level": 14,
+          "combo": 2718
         }
       }
     ],
@@ -2852,7 +2852,7 @@
   },
   {
     "id": 102,
-    "name": "粉骨砕身カジノゥ",
+    "name": "粉骨碎身赌场 (粉骨砕身カジノゥ)",
     "artist": "モリモリあつし",
     "nicknames": [
       "喵斯快跑",
@@ -2866,14 +2866,22 @@
     "bpm": 198.0,
     "duration": "02:02",
     "charters": [
-      "泡沫奶茶"
+      "AsuraZ"
     ],
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 4,
+          "combo": 897
+        },
+        "nm": {
+          "level": 9,
+          "combo": 1780
+        },
         "hd": {
-          "level": 11,
-          "combo": 1466
+          "level": 12,
+          "combo": 2256
         }
       }
     ],
@@ -4253,8 +4261,8 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 13,
-          "combo": 5187
+          "level": 14,
+          "combo": 5414
         }
       }
     ],
@@ -6195,6 +6203,10 @@
     "charts": [
       {
         "mode": "4K",
+        "nm": {
+          "level": 8,
+          "combo": 889
+        },
         "hd": {
           "level": 9,
           "combo": 1651
@@ -6555,7 +6567,7 @@
     ],
     "charts": [
       {
-        "mode": "4K",
+        "mode": "5K",
         "hd": {
           "level": 9,
           "combo": 1553
@@ -7862,7 +7874,7 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 11,
+          "level": 10,
           "combo": 707
         }
       }
@@ -8018,9 +8030,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 6,
+          "combo": 652
+        },
+        "nm": {
+          "level": 10,
+          "combo": 1564
+        },
         "hd": {
           "level": 13,
-          "combo": 1825
+          "combo": 1877
         }
       }
     ],
@@ -8591,7 +8611,7 @@
         }
       }
     ],
-    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/305.jpg?v=7edd8333325bdc4f"
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/305.jpg?v=55e4edfcff88e997"
   },
   {
     "id": 306,
@@ -8638,7 +8658,7 @@
         }
       }
     ],
-    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/307.png?v=0648525fc77387ef"
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/307.png?v=b1c0a87c1a115396"
   },
   {
     "id": 308,
@@ -8671,7 +8691,7 @@
   },
   {
     "id": 309,
-    "name": "Chaoz Airflow",
+    "name": "混沌暗流 (Chaoz Airflow)",
     "artist": "ParagonX9",
     "album": "超级电子乐Vol.1",
     "albumId": "46",
@@ -8689,7 +8709,7 @@
         }
       }
     ],
-    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/309.png?v=7a000529b466a856"
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/309.jpg?v=9d0227b9b47b7911"
   },
   {
     "id": 310,
@@ -9050,14 +9070,14 @@
     "bpm": 148.0,
     "duration": "02:16",
     "charters": [
-      "沄虓"
+      "Bassor"
     ],
     "charts": [
       {
         "mode": "4K",
         "hd": {
-          "level": 9,
-          "combo": 1452
+          "level": 13,
+          "combo": 1535
         }
       }
     ],
@@ -9294,7 +9314,7 @@
   },
   {
     "id": 332,
-    "name": "アイドル",
+    "name": "偶像 (アイドル)",
     "artist": "YOASOBI",
     "nicknames": [
       "偶像"
@@ -9321,7 +9341,7 @@
   },
   {
     "id": 333,
-    "name": "一笑懸命",
+    "name": "一笑悬命",
     "artist": "遊助",
     "nicknames": [
       "一笑悬命"
@@ -9384,7 +9404,7 @@
   },
   {
     "id": 334,
-    "name": "千本桜",
+    "name": "千本樱",
     "artist": "黒うさP feat.初音未来",
     "nicknames": [
       "术力口",
@@ -10230,18 +10250,19 @@
   {
     "id": 368,
     "name": "Bad Elixir",
-    "artist": "xi",
+    "artist": "Xi",
     "album": "极限挑战Vol.4",
-    "albumId": "59",
+    "albumId": "59,224",
+    "albumDate": "--",
     "bpm": 202.0,
-    "duration": "02:07",
+    "duration": "02:12",
     "charters": [
       "唔好乱FIE"
     ],
     "charts": [
       {
         "mode": "4K",
-        "hd": {
+        "mx": {
           "level": 14,
           "combo": 2155
         }
@@ -10521,7 +10542,11 @@
         "mode": "4K",
         "hd": {
           "level": 13,
-          "combo": 3208
+          "combo": 2063
+        },
+        "mx": {
+          "level": 14,
+          "combo": 2261
         }
       }
     ],
@@ -10892,7 +10917,7 @@
   },
   {
     "id": 393,
-    "name": "Da Vu (夜舞)",
+    "name": "夜舞 (Dạ Vũ)",
     "artist": "Tang Duy Tan&BAE",
     "album": "音乐环球行Vol.2",
     "albumId": "62",
@@ -15540,7 +15565,7 @@
         }
       }
     ],
-    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/551.png?v=0ad92d5481887351"
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/551.jpg?v=5fa3da6ce85c302a"
   },
   {
     "id": 552,
@@ -16057,9 +16082,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 4,
+          "combo": 433
+        },
+        "nm": {
+          "level": 7,
+          "combo": 897
+        },
         "hd": {
           "level": 10,
-          "combo": 1895
+          "combo": 1587
         }
       }
     ],
@@ -16497,7 +16530,7 @@
   },
   {
     "id": 587,
-    "name": "草莓果酱 (すとろべりぃ こんふぃちゅ～る)",
+    "name": "草莓♡果酱 (すとろべりぃ♡こんふぃちゅ～る)",
     "artist": "神楽めあ",
     "bpm": 126.0,
     "duration": "03:09",
@@ -18468,13 +18501,17 @@
     "charts": [
       {
         "mode": "4K",
-        "hd": {
-          "level": 11,
-          "combo": 2903
+        "ez": {
+          "level": 3,
+          "combo": 545
         },
-        "mx": {
-          "level": 13,
-          "combo": 4655
+        "nm": {
+          "level": 6,
+          "combo": 873
+        },
+        "hd": {
+          "level": 10,
+          "combo": 1397
         }
       }
     ],
@@ -27761,7 +27798,6 @@
     "id": 1010,
     "name": "Stray",
     "artist": "Feint",
-    "albumId": "223,224",
     "albumDate": "--",
     "bpm": 173.0,
     "duration": "01:55",
@@ -27836,7 +27872,6 @@
     "id": 1012,
     "name": "Parousia",
     "artist": "xi",
-    "albumId": "224",
     "albumDate": "--",
     "bpm": 158.0,
     "duration": "02:14",
@@ -32012,7 +32047,7 @@
     "name": "χρόνος",
     "artist": "Street",
     "album": "工作日挑战Vol.15",
-    "albumId": "190,224",
+    "albumId": "190",
     "albumDate": "--",
     "bpm": 190.0,
     "duration": "02:39",
@@ -36842,5 +36877,53 @@
     ],
     "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1364.jpg?v=2ca556358055f13c",
     "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1364.mp3?v=9a1225f79231ac42"
+  },
+  {
+    "id": 1365,
+    "name": "爱上猫羽茶欧尼酱",
+    "artist": "BS&AI&LY",
+    "album": "凌云被涩大战猫羽茶",
+    "albumId": "225",
+    "albumDate": "2026-11-25",
+    "bpm": 213.0,
+    "duration": "02:46",
+    "charters": [
+      "被涩and凌云"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 91,
+          "combo": 3528
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1365.jpg?v=2f719883756f2386",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1365.mp3?v=5af20cb74a74b81e"
+  },
+  {
+    "id": 1366,
+    "name": "CAINIAOYIZHAN",
+    "artist": "LY&AI",
+    "album": "凌云被涩大战猫羽茶",
+    "albumId": "225",
+    "albumDate": "2026-11-25",
+    "bpm": 181.0,
+    "duration": "02:30",
+    "charters": [
+      "LY&BS"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 67,
+          "combo": 2986
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1366.jpg?v=101f502297b0d85a",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1366.mp3?v=e6cac8673611630e"
   }
 ]
