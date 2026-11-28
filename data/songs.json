@@ -37111,6 +37111,30 @@
     "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1364.mp3?v=9a1225f79231ac42"
   },
   {
+    "id": 1365,
+    "name": "爱上猫羽茶欧尼酱",
+    "artist": "BS&AI&LY",
+    "album": "凌云被涩大战猫羽茶",
+    "albumId": "225",
+    "albumDate": "2026-11-25",
+    "bpm": 213.0,
+    "duration": "02:46",
+    "charters": [
+      "被涩and凌云"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 1,
+          "combo": 3528
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1365.jpg?v=2f719883756f2386",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1365.mp3?v=5af20cb74a74b81e"
+  },
+  {
     "id": 1366,
     "name": "菜鸟驿站大危机",
     "artist": "LY&AI",
