@@ -83,7 +83,7 @@
           "combo": 697
         },
         "hd": {
-          "level": 8,
+          "level": 9,
           "combo": 958
         }
       },
@@ -98,7 +98,7 @@
           "combo": 697
         },
         "hd": {
-          "level": 8,
+          "level": 9,
           "combo": 958
         }
       },
@@ -113,7 +113,7 @@
           "combo": 697
         },
         "hd": {
-          "level": 8,
+          "level": 9,
           "combo": 958
         }
       }
@@ -1404,14 +1404,14 @@
     "bpm": 185.0,
     "duration": "02:30",
     "charters": [
-      "Bassor"
+      "Bassor & 凌云归故里"
     ],
     "charts": [
       {
         "mode": "4K",
         "hd": {
-          "level": 10,
-          "combo": 2256
+          "level": 13,
+          "combo": 2321
         }
       }
     ],
@@ -2639,9 +2639,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 5,
+          "combo": 797
+        },
+        "nm": {
+          "level": 8,
+          "combo": 1226
+        },
         "hd": {
-          "level": 11,
-          "combo": 1844
+          "level": 12,
+          "combo": 1695
         }
       }
     ],
@@ -2918,7 +2926,7 @@
       {
         "mode": "5K",
         "ez": {
-          "level": 4,
+          "level": 5,
           "combo": 451
         },
         "nm": {
@@ -4426,7 +4434,7 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 11,
+          "level": 12,
           "combo": 3539
         }
       }
@@ -5373,9 +5381,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 5,
+          "combo": 701
+        },
+        "nm": {
+          "level": 9,
+          "combo": 1097
+        },
         "hd": {
-          "level": 14,
-          "combo": 2474
+          "level": 13,
+          "combo": 1974
         }
       }
     ],
@@ -5671,9 +5687,21 @@
     "charts": [
       {
         "mode": "6K",
+        "ez": {
+          "level": 5,
+          "combo": 692
+        },
+        "nm": {
+          "level": 8,
+          "combo": 1229
+        },
         "hd": {
+          "level": 11,
+          "combo": 1852
+        },
+        "mx": {
           "level": 13,
-          "combo": 2236
+          "combo": 2164
         }
       }
     ],
@@ -7987,7 +8015,7 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 10,
+          "level": 11,
           "combo": 2041
         }
       }
@@ -8905,9 +8933,17 @@
       },
       {
         "mode": "5K",
+        "ez": {
+          "level": 4,
+          "combo": 735
+        },
+        "nm": {
+          "level": 8,
+          "combo": 1301
+        },
         "hd": {
-          "level": 9,
-          "combo": 1946
+          "level": 10,
+          "combo": 1901
         }
       },
       {
@@ -9681,9 +9717,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 5,
+          "combo": 1821
+        },
+        "nm": {
+          "level": 10,
+          "combo": 2917
+        },
         "hd": {
           "level": 12,
-          "combo": 2977
+          "combo": 3940
         }
       }
     ],
@@ -9728,9 +9772,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 5,
+          "combo": 1351
+        },
+        "nm": {
+          "level": 10,
+          "combo": 1619
+        },
         "hd": {
           "level": 12,
-          "combo": 2054
+          "combo": 2044
         }
       }
     ],
@@ -11481,9 +11533,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 4,
+          "combo": 1145
+        },
+        "nm": {
+          "level": 8,
+          "combo": 1500
+        },
         "hd": {
           "level": 11,
-          "combo": 1772
+          "combo": 1810
         }
       }
     ],
@@ -14495,16 +14555,16 @@
       {
         "mode": "4K",
         "ez": {
-          "level": 2,
-          "combo": 279
+          "level": 3,
+          "combo": 235
         },
         "nm": {
           "level": 5,
-          "combo": 493
+          "combo": 390
         },
         "hd": {
           "level": 7,
-          "combo": 835
+          "combo": 679
         }
       },
       {
@@ -14632,15 +14692,15 @@
         "mode": "5K",
         "ez": {
           "level": 3,
-          "combo": 601
+          "combo": 654
         },
         "nm": {
-          "level": 6,
-          "combo": 894
+          "level": 7,
+          "combo": 915
         },
         "hd": {
-          "level": 9,
-          "combo": 1011
+          "level": 10,
+          "combo": 1189
         }
       },
       {
@@ -14676,16 +14736,16 @@
       {
         "mode": "4K",
         "ez": {
-          "level": 2,
+          "level": 3,
           "combo": 457
         },
         "nm": {
-          "level": 6,
-          "combo": 936
+          "level": 7,
+          "combo": 945
         },
         "hd": {
-          "level": 9,
-          "combo": 1169
+          "level": 10,
+          "combo": 1181
         }
       },
       {
@@ -14737,15 +14797,15 @@
         "mode": "4K",
         "ez": {
           "level": 4,
-          "combo": 610
+          "combo": 616
         },
         "nm": {
           "level": 8,
-          "combo": 980
+          "combo": 962
         },
         "hd": {
-          "level": 10,
-          "combo": 1169
+          "level": 11,
+          "combo": 1261
         }
       },
       {
@@ -17684,16 +17744,16 @@
       {
         "mode": "5K",
         "ez": {
-          "level": 4,
-          "combo": 563
+          "level": 3,
+          "combo": 571
         },
         "nm": {
           "level": 7,
-          "combo": 1119
+          "combo": 1110
         },
         "hd": {
           "level": 11,
-          "combo": 1680
+          "combo": 1681
         }
       },
       {
@@ -17733,16 +17793,16 @@
       {
         "mode": "4K",
         "ez": {
-          "level": 5,
-          "combo": 726
+          "level": 4,
+          "combo": 740
         },
         "nm": {
-          "level": 9,
-          "combo": 1848
+          "level": 8,
+          "combo": 1397
         },
         "hd": {
           "level": 12,
-          "combo": 1956
+          "combo": 1963
         }
       },
       {
@@ -18828,9 +18888,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 5,
+          "combo": 1363
+        },
+        "nm": {
+          "level": 10,
+          "combo": 2517
+        },
         "hd": {
           "level": 14,
-          "combo": 3553
+          "combo": 3561
         }
       }
     ],
@@ -19378,9 +19446,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 5,
+          "combo": 1201
+        },
+        "nm": {
+          "level": 10,
+          "combo": 1592
+        },
         "hd": {
           "level": 13,
-          "combo": 2114
+          "combo": 2132
         }
       }
     ],
@@ -19423,9 +19499,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 4,
+          "combo": 768
+        },
+        "nm": {
+          "level": 8,
+          "combo": 1218
+        },
         "hd": {
           "level": 10,
-          "combo": 1959
+          "combo": 1842
         }
       }
     ],
@@ -20713,9 +20797,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 4,
+          "combo": 689
+        },
+        "nm": {
+          "level": 8,
+          "combo": 1136
+        },
         "hd": {
           "level": 11,
-          "combo": 1352
+          "combo": 1384
         }
       }
     ],
@@ -21780,9 +21872,17 @@
     "charts": [
       {
         "mode": "5K",
+        "ez": {
+          "level": 4,
+          "combo": 733
+        },
+        "nm": {
+          "level": 7,
+          "combo": 1294
+        },
         "hd": {
           "level": 10,
-          "combo": 2300
+          "combo": 2298
         }
       }
     ],
@@ -22887,9 +22987,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 4,
+          "combo": 661
+        },
+        "nm": {
+          "level": 8,
+          "combo": 1065
+        },
         "hd": {
           "level": 11,
-          "combo": 1986
+          "combo": 1994
         }
       }
     ],
@@ -23296,9 +23404,17 @@
     "charts": [
       {
         "mode": "5K",
+        "ez": {
+          "level": 4,
+          "combo": 877
+        },
+        "nm": {
+          "level": 7,
+          "combo": 1316
+        },
         "hd": {
           "level": 10,
-          "combo": 1726
+          "combo": 1731
         }
       }
     ],
@@ -23340,9 +23456,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 4,
+          "combo": 1151
+        },
+        "nm": {
+          "level": 8,
+          "combo": 1493
+        },
         "hd": {
           "level": 12,
-          "combo": 1849
+          "combo": 1851
         }
       }
     ],
@@ -23894,9 +24018,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 3,
+          "combo": 410
+        },
+        "nm": {
+          "level": 6,
+          "combo": 1171
+        },
         "hd": {
           "level": 9,
-          "combo": 1518
+          "combo": 1525
         }
       }
     ],
@@ -23953,9 +24085,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 4,
+          "combo": 618
+        },
+        "nm": {
+          "level": 7,
+          "combo": 925
+        },
         "hd": {
           "level": 10,
-          "combo": 1502
+          "combo": 1483
         }
       }
     ],
@@ -24265,12 +24405,20 @@
         "hd": {
           "level": 13,
           "combo": 2534
+        },
+        "mx": {
+          "level": 13,
+          "combo": 2534
         }
       },
       {
         "mode": "6K",
         "hd": {
           "level": 14,
+          "combo": 2784
+        },
+        "mx": {
+          "level": 13,
           "combo": 2784
         }
       }
@@ -24295,6 +24443,14 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 5,
+          "combo": 1169
+        },
+        "nm": {
+          "level": 10,
+          "combo": 1606
+        },
         "hd": {
           "level": 12,
           "combo": 2314
@@ -24310,6 +24466,10 @@
       {
         "mode": "6K",
         "hd": {
+          "level": 13,
+          "combo": 3435
+        },
+        "mx": {
           "level": 13,
           "combo": 3435
         }
@@ -24336,14 +24496,14 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 13,
+          "level": 12,
           "combo": 2741
         }
       },
       {
         "mode": "5K",
         "hd": {
-          "level": 13,
+          "level": 12,
           "combo": 2594
         }
       },
@@ -24354,7 +24514,7 @@
           "combo": 2691
         },
         "mx": {
-          "level": 15,
+          "level": 14,
           "combo": 3990
         }
       }
@@ -26325,6 +26485,14 @@
     "charts": [
       {
         "mode": "5K",
+        "ez": {
+          "level": 5,
+          "combo": 701
+        },
+        "nm": {
+          "level": 10,
+          "combo": 1256
+        },
         "hd": {
           "level": 12,
           "combo": 1727
@@ -26864,9 +27032,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 5,
+          "combo": 1569
+        },
+        "nm": {
+          "level": 9,
+          "combo": 1979
+        },
         "hd": {
           "level": 13,
-          "combo": 2539
+          "combo": 2544
         }
       }
     ],
@@ -27198,6 +27374,14 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 5,
+          "combo": 457
+        },
+        "nm": {
+          "level": 9,
+          "combo": 1334
+        },
         "hd": {
           "level": 13,
           "combo": 3389
@@ -27205,9 +27389,17 @@
       },
       {
         "mode": "5K",
+        "ez": {
+          "level": 5,
+          "combo": 457
+        },
+        "nm": {
+          "level": 9,
+          "combo": 1338
+        },
         "hd": {
           "level": 13,
-          "combo": 3407
+          "combo": 3411
         }
       }
     ],
@@ -27575,9 +27767,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 4,
+          "combo": 352
+        },
+        "nm": {
+          "level": 7,
+          "combo": 694
+        },
         "hd": {
-          "level": 9,
-          "combo": 943
+          "level": 10,
+          "combo": 982
         }
       }
     ],
@@ -27809,15 +28009,15 @@
         "mode": "4K",
         "ez": {
           "level": 3,
-          "combo": 694
+          "combo": 895
         },
         "nm": {
           "level": 8,
-          "combo": 1118
+          "combo": 1230
         },
         "hd": {
           "level": 10,
-          "combo": 1340
+          "combo": 1792
         }
       }
     ],
@@ -28728,8 +28928,8 @@
           "combo": 1954
         },
         "mx": {
-          "level": 14,
-          "combo": 3124
+          "level": 13,
+          "combo": 3099
         }
       }
     ],
@@ -29117,9 +29317,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 4,
+          "combo": 1264
+        },
+        "nm": {
+          "level": 8,
+          "combo": 1660
+        },
         "hd": {
           "level": 12,
-          "combo": 1959
+          "combo": 1964
         }
       }
     ],
@@ -29139,9 +29347,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 4,
+          "combo": 709
+        },
+        "nm": {
+          "level": 8,
+          "combo": 1218
+        },
         "hd": {
-          "level": 12,
-          "combo": 2274
+          "level": 11,
+          "combo": 1585
         }
       }
     ],
@@ -29577,15 +29793,15 @@
         "mode": "4K",
         "ez": {
           "level": 4,
-          "combo": 885
+          "combo": 884
         },
         "nm": {
           "level": 8,
-          "combo": 1758
+          "combo": 1759
         },
         "hd": {
-          "level": 13,
-          "combo": 2177
+          "level": 12,
+          "combo": 2070
         }
       }
     ],
@@ -29925,9 +30141,17 @@
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 3,
+          "combo": 504
+        },
+        "nm": {
+          "level": 6,
+          "combo": 1198
+        },
         "hd": {
           "level": 8,
-          "combo": 1332
+          "combo": 1318
         }
       }
     ],
@@ -31267,9 +31491,17 @@
     "charts": [
       {
         "mode": "5K",
+        "ez": {
+          "level": 4,
+          "combo": 974
+        },
+        "nm": {
+          "level": 8,
+          "combo": 1432
+        },
         "hd": {
           "level": 11,
-          "combo": 1810
+          "combo": 1905
         }
       }
     ],
@@ -35127,7 +35359,7 @@
         },
         "hd": {
           "level": 13,
-          "combo": 1711
+          "combo": 1710
         }
       }
     ],
@@ -36879,32 +37111,8 @@
     "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1364.mp3?v=9a1225f79231ac42"
   },
   {
-    "id": 1365,
-    "name": "爱上猫羽茶欧尼酱",
-    "artist": "BS&AI&LY",
-    "album": "凌云被涩大战猫羽茶",
-    "albumId": "225",
-    "albumDate": "2026-11-25",
-    "bpm": 213.0,
-    "duration": "02:46",
-    "charters": [
-      "被涩and凌云"
-    ],
-    "charts": [
-      {
-        "mode": "4K",
-        "hd": {
-          "level": 91,
-          "combo": 3528
-        }
-      }
-    ],
-    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1365.jpg?v=2f719883756f2386",
-    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1365.mp3?v=5af20cb74a74b81e"
-  },
-  {
     "id": 1366,
-    "name": "CAINIAOYIZHAN",
+    "name": "菜鸟驿站大危机",
     "artist": "LY&AI",
     "album": "凌云被涩大战猫羽茶",
     "albumId": "225",
@@ -36918,12 +37126,116 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 67,
+          "level": 1,
           "combo": 2986
         }
       }
     ],
     "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1366.jpg?v=101f502297b0d85a",
     "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1366.mp3?v=e6cac8673611630e"
+  },
+  {
+    "id": 1367,
+    "name": "节奏一哥猫羽茶",
+    "artist": "AI&LY",
+    "album": "凌云被涩大战猫羽茶",
+    "albumId": "225",
+    "albumDate": "2026-11-25",
+    "bpm": 165.0,
+    "duration": "03:19",
+    "charters": [
+      "凌云归故里"
+    ],
+    "charts": [],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1367.jpg?v=577c8acd81920a6b",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1367.mp3?v=2c36ce29c2edbc25"
+  },
+  {
+    "id": 1368,
+    "name": "猫羽茶臭到我了",
+    "artist": "豆包",
+    "album": "凌云被涩大战猫羽茶",
+    "albumId": "225",
+    "albumDate": "2026-11-25",
+    "bpm": 197.5,
+    "duration": "03:13",
+    "charters": [
+      "Bassor vs. 凌云、Bassor"
+    ],
+    "charts": [],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1368.jpg?v=ab6f81cccb8ec7d8",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1368.mp3?v=a1a4eef1630f9ecf"
+  },
+  {
+    "id": 1369,
+    "name": "不要再玩节奏啦",
+    "artist": "孩子",
+    "album": "凌云被涩大战猫羽茶",
+    "albumId": "225",
+    "albumDate": "2026-11-25",
+    "bpm": 165.0,
+    "duration": "02:16",
+    "charters": [
+      "贝瑟"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 13,
+          "combo": 2547
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1369.jpg?v=614f0d991dc05b70",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1369.mp3?v=88b6f41522ed7c20"
+  },
+  {
+    "id": 1370,
+    "name": "猫羽茶直播间又被封了！",
+    "artist": "AI&LY",
+    "album": "凌云被涩大战猫羽茶",
+    "albumId": "225",
+    "albumDate": "2026-11-25",
+    "bpm": 180.0,
+    "duration": "02:09",
+    "charters": [
+      "凌云/被涩"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 1,
+          "combo": 2450
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1370.jpg?v=a0de398932262089",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1370.mp3?v=9d5a17091b90f828"
+  },
+  {
+    "id": 1371,
+    "name": "念猫师（司凤版）",
+    "artist": "ai",
+    "album": "凌云被涩大战猫羽茶",
+    "albumId": "225",
+    "albumDate": "2026-11-25",
+    "bpm": 143.0,
+    "duration": "02:33",
+    "charters": [
+      "凌云大战被涩"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 0,
+          "combo": 2554
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1371.jpg?v=6e95b9553b9887d6",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1371.mp3?v=9474d53d4ad69ce2"
   }
 ]
