@@ -8972,14 +8972,14 @@
     "bpm": 200.0,
     "duration": "02:24",
     "charters": [
-      "艾瑞克"
+      "AsuraZ"
     ],
     "charts": [
       {
         "mode": "4K",
         "hd": {
           "level": 13,
-          "combo": 2940
+          "combo": 2162
         }
       }
     ],
@@ -37921,5 +37921,181 @@
     ],
     "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1400.jpg?v=18d325565be85be4",
     "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1400.mp3?v=fd43e9cf53cff7b9"
+  },
+  {
+    "id": 1401,
+    "name": "Identity Part 4",
+    "artist": "SHK",
+    "albumDate": "--",
+    "bpm": 140.0,
+    "duration": "01:53",
+    "charters": [
+      "破轴BrokenWill"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 12,
+          "combo": 1497
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1401.jpg?v=7c1e9dc280e7dd87",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1401.mp3?v=8dd66f2d267b03f6"
+  },
+  {
+    "id": 1402,
+    "name": "Earth Quake",
+    "artist": "KAZE.o2SE",
+    "albumDate": "--",
+    "bpm": 150.0,
+    "duration": "03:11",
+    "charters": [
+      "XYC"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "mx": {
+          "level": 12,
+          "combo": 2250
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1402.jpg?v=b5d8e94c1408e876",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1402.mp3?v=60f38d4046935dbc"
+  },
+  {
+    "id": 1403,
+    "name": "死月",
+    "artist": "SHK",
+    "albumDate": "--",
+    "bpm": 160.0,
+    "duration": "02:47",
+    "charters": [
+      "XYC"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 11,
+          "combo": 2076
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1403.jpg?v=b71867a58d6c6de2",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1403.mp3?v=540675a538ec2744"
+  },
+  {
+    "id": 1404,
+    "name": "Sunny Day",
+    "artist": "Rakon",
+    "albumDate": "--",
+    "bpm": 138.0,
+    "duration": "02:16",
+    "charters": [
+      "StarryNight01"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 12,
+          "combo": 1429
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1404.jpg?v=f5e6a3a66dc985c6",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1404.mp3?v=0971af8b473f7026"
+  },
+  {
+    "id": 1405,
+    "name": "Super Stylin'",
+    "artist": "Warak",
+    "albumDate": "--",
+    "bpm": 146.0,
+    "duration": "02:30",
+    "charters": [
+      "Liccha"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 11,
+          "combo": 1858
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1405.jpg?v=5fdb8adc21d35689",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1405.mp3?v=3df081dc6aa74a5e"
+  },
+  {
+    "id": 1406,
+    "name": "Open Your Mind",
+    "artist": "Red Pulse",
+    "albumDate": "--",
+    "bpm": 144.0,
+    "duration": "02:12",
+    "charters": [
+      "lingyun_guli"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 12,
+          "combo": 1593
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1406.jpg?v=6dd35249f4d8dbf4",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1406.mp3?v=d3d008d8634ef1ad"
+  },
+  {
+    "id": 1407,
+    "name": "CLOSER",
+    "artist": "FE",
+    "albumDate": "--",
+    "bpm": 132.0,
+    "duration": "02:15",
+    "charters": [
+      "神馬 a.k.a asdwadsxc"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 10,
+          "combo": 1303
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1407.jpg?v=c3de12116b22edb3",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1407.mp3?v=92229644020cfe80"
+  },
+  {
+    "id": 1408,
+    "name": "Intersect Thunderbolt-Remix",
+    "artist": "埼玉最終兵器",
+    "albumDate": "--",
+    "bpm": 250.0,
+    "duration": "02:11",
+    "charters": [
+      "XYC"
+    ],
+    "charts": [
+      {
+        "mode": "6K",
+        "mx": {
+          "level": 15,
+          "combo": 3969
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1408.jpg?v=4e3662fbf7223329",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1408.mp3?v=09fe0c8d2964e820"
   }
 ]
