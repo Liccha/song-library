@@ -678,14 +678,14 @@
     "bpm": 191.0,
     "duration": "02:53",
     "charters": [
-      "Bassor"
+      "Bassor、Liccha"
     ],
     "charts": [
       {
         "mode": "4K",
         "hd": {
-          "level": 12,
-          "combo": 2808
+          "level": 13,
+          "combo": 2564
         }
       },
       {
@@ -705,11 +705,18 @@
     "album": "动感节拍Vol.1",
     "albumId": "4",
     "bpm": 175.0,
-    "duration": "03:31",
+    "duration": "02:40",
     "charters": [
       "Bassor"
     ],
     "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 13,
+          "combo": 2473
+        }
+      },
       {
         "mode": "5K",
         "hd": {
@@ -1310,8 +1317,7 @@
     ],
     "artistNick": "camellia",
     "album": "律动电玩Vol.1",
-    "albumId": "9,223",
-    "albumDate": "--",
+    "albumId": "9",
     "bpm": 181.0,
     "duration": "02:45",
     "charters": [
@@ -1816,7 +1822,7 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 10,
+          "level": 8,
           "combo": 1622
         }
       }
@@ -3361,7 +3367,7 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 10,
+          "level": 12,
           "combo": 4767
         }
       }
@@ -5062,7 +5068,7 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 10,
+          "level": 11,
           "combo": 1692
         }
       }
@@ -9284,9 +9290,16 @@
     "bpm": 155.0,
     "duration": "02:48",
     "charters": [
-      "Rovlas"
+      "Rovlas、AsuraZ"
     ],
     "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 11,
+          "combo": 2048
+        }
+      },
       {
         "mode": "5K",
         "hd": {
@@ -10085,7 +10098,7 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 11,
+          "level": 12,
           "combo": 2254
         }
       }
@@ -10304,8 +10317,7 @@
     "name": "Bad Elixir",
     "artist": "Xi",
     "album": "极限挑战Vol.4",
-    "albumId": "59,224",
-    "albumDate": "--",
+    "albumId": "59",
     "bpm": 202.0,
     "duration": "02:12",
     "charters": [
@@ -25492,8 +25504,7 @@
     "name": "Ignite",
     "artist": "Jeff Williams/Casey Lee Williams",
     "album": "心愿点歌台Vol.6",
-    "albumId": "150,223",
-    "albumDate": "--",
+    "albumId": "150",
     "bpm": 145.5,
     "duration": "02:23",
     "charters": [
@@ -26039,8 +26050,7 @@
     ],
     "artistNick": "联动",
     "album": "Monthly Event: 中二节奏",
-    "albumId": "153,223",
-    "albumDate": "--",
+    "albumId": "153",
     "bpm": 200.0,
     "duration": "02:19",
     "charters": [
@@ -26100,8 +26110,7 @@
     ],
     "artistNick": "联动",
     "album": "Monthly Event: 中二节奏",
-    "albumId": "153,223",
-    "albumDate": "--",
+    "albumId": "153",
     "bpm": 140.0,
     "duration": "02:21",
     "charters": [
@@ -26912,7 +26921,7 @@
     "name": "神的随波逐流",
     "artist": "れるりりfeat.初音未来/鏡音铃/GUMI",
     "album": "术力口の精选集Vol.6",
-    "albumId": "187",
+    "albumId": "174",
     "bpm": 135.0,
     "duration": "02:32",
     "charters": [
@@ -27502,8 +27511,8 @@
     "name": "Reflection and Decision",
     "artist": "Zhu Jintai",
     "album": "主线三<镜水奇谈>",
-    "albumId": "163,223",
-    "albumDate": "--",
+    "albumId": "163",
+    "albumDate": "2026-01-21",
     "bpm": 104.0,
     "duration": "02:08",
     "charters": [
@@ -27525,8 +27534,7 @@
     "name": "The Moment of Dreams",
     "artist": "澤野弘之",
     "album": "主线三<镜水奇谈>",
-    "albumId": "163,223",
-    "albumDate": "--",
+    "albumId": "163",
     "bpm": 140.0,
     "duration": "03:19",
     "charters": [
@@ -27570,8 +27578,7 @@
     "name": "The Wings of Wind",
     "artist": "Ample Sound",
     "album": "主线三<镜水奇谈>",
-    "albumId": "163,223",
-    "albumDate": "--",
+    "albumId": "163",
     "bpm": 160.0,
     "duration": "01:31",
     "charters": [
@@ -27600,8 +27607,7 @@
     "name": "Syntony Rayleigh",
     "artist": "Rovlas",
     "album": "主线三<镜水奇谈>",
-    "albumId": "163,223",
-    "albumDate": "--",
+    "albumId": "163",
     "bpm": 170.0,
     "duration": "02:58",
     "charters": [
@@ -27641,8 +27647,7 @@
     "name": "The Consonance",
     "artist": "Rovlas",
     "album": "主线三<镜水奇谈>",
-    "albumId": "163,223",
-    "albumDate": "--",
+    "albumId": "163",
     "bpm": 175.0,
     "duration": "02:02",
     "charters": [
@@ -27690,8 +27695,7 @@
     "name": "Etherealizer Timeout",
     "artist": "Rovlas",
     "album": "主线三<镜水奇谈>",
-    "albumId": "163,223",
-    "albumDate": "--",
+    "albumId": "163",
     "bpm": 180.0,
     "duration": "02:11",
     "charters": [
@@ -28102,8 +28106,7 @@
     "name": "TYR",
     "artist": "Rune Caster",
     "album": "工作日挑战Vol.14",
-    "albumId": "181,223",
-    "albumDate": "--",
+    "albumId": "181",
     "bpm": 190.0,
     "duration": "02:20",
     "charters": [
@@ -28273,8 +28276,7 @@
     ],
     "artistNick": "术力口",
     "album": "Monthly Event: 拜年祭",
-    "albumId": "165,223",
-    "albumDate": "--",
+    "albumId": "165",
     "bpm": 130.0,
     "duration": "02:06",
     "charters": [
@@ -29020,7 +29022,7 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 7,
+          "level": 8,
           "combo": 1403
         }
       }
@@ -29061,8 +29063,8 @@
       "联动"
     ],
     "album": "Monthly Event: 万相风采",
-    "albumId": "169,223",
-    "albumDate": "--",
+    "albumId": "169",
+    "albumDate": "B2026-03-01",
     "bpm": 140.0,
     "duration": "01:33",
     "charters": [
@@ -29148,8 +29150,8 @@
       "原神"
     ],
     "album": "Monthly Event: 万相风采",
-    "albumId": "169,223",
-    "albumDate": "--",
+    "albumId": "169",
+    "albumDate": "B2026-03-01",
     "bpm": 120.0,
     "duration": "03:27",
     "charters": [
@@ -29208,8 +29210,8 @@
       "联动"
     ],
     "album": "Monthly Event: 万相风采",
-    "albumId": "169,223",
-    "albumDate": "--",
+    "albumId": "169",
+    "albumDate": "B2026-03-01",
     "bpm": 179.83,
     "duration": "03:49",
     "charters": [
@@ -29368,8 +29370,7 @@
     "name": "Ars",
     "artist": "Connexio/RYOQUCHA/Link''0/MoAE：.",
     "album": "动感节拍Vol.10",
-    "albumId": "170,223",
-    "albumDate": "--",
+    "albumId": "170",
     "bpm": 194.0,
     "duration": "03:45",
     "charters": [
@@ -29781,8 +29782,7 @@
     "name": "BREaK! BREaK! BREaK!",
     "artist": "HiTECH NINJA / Cranky",
     "album": "工作日挑战Vol.13",
-    "albumId": "173,223",
-    "albumDate": "--",
+    "albumId": "173",
     "bpm": 165.0,
     "duration": "02:28",
     "charters": [
@@ -32759,8 +32759,8 @@
     "name": "壱雫空",
     "artist": "MyGo!!!!!",
     "album": "炫彩之音Vol.4",
-    "albumId": "193,223",
-    "albumDate": "--",
+    "albumId": "193",
+    "albumDate": "2026-06-06",
     "bpm": 204.0,
     "duration": "01:35",
     "charters": [
@@ -37168,9 +37168,17 @@
     "bpm": 165.0,
     "duration": "03:19",
     "charters": [
-      "凌云归故里"
+      "LY&BS"
     ],
-    "charts": [],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 14,
+          "combo": 4254
+        }
+      }
+    ],
     "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1367.jpg?v=577c8acd81920a6b",
     "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1367.mp3?v=2c36ce29c2edbc25"
   },
@@ -37186,7 +37194,19 @@
     "charters": [
       "Bassor vs. 凌云、Bassor"
     ],
-    "charts": [],
+    "charts": [
+      {
+        "mode": "4K",
+        "nm": {
+          "level": 78,
+          "combo": 3133
+        },
+        "hd": {
+          "level": 91,
+          "combo": 3072
+        }
+      }
+    ],
     "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1368.jpg?v=ab6f81cccb8ec7d8",
     "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1368.mp3?v=a1a4eef1630f9ecf"
   },
@@ -37261,5 +37281,645 @@
     ],
     "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1371.jpg?v=6e95b9553b9887d6",
     "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1371.mp3?v=9474d53d4ad69ce2"
+  },
+  {
+    "id": 1372,
+    "name": "猫建国是谁呀",
+    "artist": "AI & 被涩",
+    "album": "凌云被涩大战猫羽茶",
+    "albumId": "225",
+    "albumDate": "2026-11-25",
+    "bpm": 210.0,
+    "duration": "02:59",
+    "charters": [
+      "Bassor和凌云"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 67,
+          "combo": 3755
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1372.jpg?v=f5a82fc3954b1e2c",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1372.mp3?v=f6666b2e49b75d42"
+  },
+  {
+    "id": 1373,
+    "name": "我最受欢迎",
+    "artist": "矢島晶子",
+    "albumDate": "--",
+    "bpm": 1641.0,
+    "duration": "01:39",
+    "charters": [
+      "神馬 a.k.a asdwadsxc"
+    ],
+    "charts": [
+      {
+        "mode": "5K",
+        "nm": {
+          "level": 6,
+          "combo": 777
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1373.jpg?v=8e659119a9d1b4c5",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1373.mp3?v=c16b5f87fac8c533"
+  },
+  {
+    "id": 1374,
+    "name": "金鱼充满活力的警报!",
+    "artist": "内田順子",
+    "albumDate": "--",
+    "bpm": 145.1,
+    "duration": "01:17",
+    "charters": [
+      "AsuraZ"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 7,
+          "combo": 727
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1374.jpg?v=49f245370281dbd6",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1374.mp3?v=710bcd1e245922e4"
+  },
+  {
+    "id": 1375,
+    "name": "把爱夺回来!!",
+    "artist": "Crystal King",
+    "albumDate": "--",
+    "bpm": 160.0,
+    "duration": "01:33",
+    "charters": [
+      "XYC"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 8,
+          "combo": 1263
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1375.jpg?v=9931e80a2c718bb2",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1375.mp3?v=27c576e47b20af69"
+  },
+  {
+    "id": 1376,
+    "name": "Break In2 The Nite",
+    "artist": "m.o.v.e",
+    "albumDate": "--",
+    "bpm": 130.0,
+    "duration": "01:36",
+    "charters": [
+      "AsuraZ"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 10,
+          "combo": 1085
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1376.jpg?v=d50880197acb93b7",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1376.mp3?v=51151d5512d2cb9a"
+  },
+  {
+    "id": 1377,
+    "name": "只注视着你",
+    "artist": "大黒摩季",
+    "albumDate": "--",
+    "bpm": 120.0,
+    "duration": "02:29",
+    "charters": [
+      "StarryNight01"
+    ],
+    "charts": [
+      {
+        "mode": "6K",
+        "mx": {
+          "level": 12,
+          "combo": 2289
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1377.jpg?v=fa508efe6d384311",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1377.mp3?v=f5f27f6cc7670178"
+  },
+  {
+    "id": 1378,
+    "name": "Back on the Rocks",
+    "artist": "Mega NRG Man",
+    "albumDate": "--",
+    "bpm": 156.0,
+    "duration": "02:22",
+    "charters": [
+      "神馬 a.k.a asdwadsxc"
+    ],
+    "charts": [
+      {
+        "mode": "5K",
+        "hd": {
+          "level": 12,
+          "combo": 1624
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1378.jpg?v=fa13813d3a77e073",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1378.mp3?v=29e2417b24075ddf"
+  },
+  {
+    "id": 1379,
+    "name": "献给你的罗曼蒂克",
+    "artist": "橋本潮",
+    "albumDate": "--",
+    "bpm": 159.68,
+    "duration": "01:38",
+    "charters": [
+      "StarryNight01"
+    ],
+    "charts": [
+      {
+        "mode": "5K",
+        "mx": {
+          "level": 11,
+          "combo": 1258
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1379.jpg?v=f1c39b9330df7a12",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1379.mp3?v=654d66c413e70811"
+  },
+  {
+    "id": 1380,
+    "name": "Starlight Factory",
+    "artist": "ATAS",
+    "albumDate": "--",
+    "bpm": 150.0,
+    "duration": "02:17",
+    "charters": [
+      "神馬 a.k.a asdwadsxc"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 11,
+          "combo": 1144
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1380.jpg?v=0b346fd4ccb30e21",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1380.mp3?v=2e5ecfde7fb503d5"
+  },
+  {
+    "id": 1381,
+    "name": "Nothing Else",
+    "artist": "KIEN",
+    "albumDate": "--",
+    "bpm": 125.0,
+    "duration": "02:22",
+    "charters": [
+      "神馬 a.k.a asdwadsxc"
+    ],
+    "charts": [
+      {
+        "mode": "5K",
+        "hd": {
+          "level": 12,
+          "combo": 1184
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1381.jpg?v=b9f595000c388755",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1381.mp3?v=9c6942e203b1e078"
+  },
+  {
+    "id": 1382,
+    "name": "Dement ~After Legend~",
+    "artist": "Lunatic Sounds",
+    "albumDate": "--",
+    "bpm": 210.0,
+    "duration": "02:09",
+    "charters": [
+      "StarryNight01"
+    ],
+    "charts": [
+      {
+        "mode": "6K",
+        "nm": {
+          "level": 10,
+          "combo": 1740
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1382.jpg?v=01173b41f0be27cd",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1382.mp3?v=a916ac46d8fcd045"
+  },
+  {
+    "id": 1383,
+    "name": "Stay 2022",
+    "artist": "전준규",
+    "albumDate": "--",
+    "bpm": 126.0,
+    "duration": "02:22",
+    "charters": [
+      "XYC"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 9,
+          "combo": 1205
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1383.jpg?v=a0e939379d4dccc7",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1383.mp3?v=42a463355572b839"
+  },
+  {
+    "id": 1384,
+    "name": "A Site De La Rue",
+    "artist": "STREME REVERIE",
+    "albumDate": "--",
+    "bpm": 186.0,
+    "duration": "02:09",
+    "charters": [
+      "AsuraZ"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 11,
+          "combo": 1542
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1384.jpg?v=f5b4e813563b9d9e",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1384.mp3?v=921a183c22378046"
+  },
+  {
+    "id": 1385,
+    "name": "The Future",
+    "artist": "Remix Station",
+    "albumDate": "--",
+    "bpm": 146.0,
+    "duration": "01:30",
+    "charters": [
+      "Kevinx929"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 12,
+          "combo": 899
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1385.jpg?v=c0df80d1930faf75",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1385.mp3?v=c954e05d962b7727"
+  },
+  {
+    "id": 1386,
+    "name": "WHEEL OF FIRE",
+    "artist": "RAVEN@TION",
+    "albumDate": "--",
+    "bpm": 180.0,
+    "duration": "01:55",
+    "charters": [
+      "Kevinx929"
+    ],
+    "charts": [
+      {
+        "mode": "6K",
+        "hd": {
+          "level": 12,
+          "combo": 1477
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1386.jpg?v=5c69344bc40dc6d2",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1386.mp3?v=0642a79f5fd53fc2"
+  },
+  {
+    "id": 1387,
+    "name": "Enter The Universe",
+    "artist": "GOTH",
+    "albumDate": "--",
+    "bpm": 162.0,
+    "duration": "01:56",
+    "charters": [
+      "XYC"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 10,
+          "combo": 1348
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1387.jpg?v=2a3ab7f65b12afb9",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1387.mp3?v=29d28845b4fa1f62"
+  },
+  {
+    "id": 1388,
+    "name": "Interstellar Travel",
+    "artist": "USAO",
+    "albumDate": "--",
+    "bpm": 180.0,
+    "duration": "02:28",
+    "charters": [
+      "x1u1u0233"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "mx": {
+          "level": 13,
+          "combo": 2157
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1388.jpg?v=e8ab3c8b5394a3f0",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1388.mp3?v=e485e9b606dc04fb"
+  },
+  {
+    "id": 1389,
+    "name": "Programmed Universe",
+    "artist": "kors k",
+    "albumDate": "--",
+    "bpm": 147.0,
+    "duration": "01:51",
+    "charters": [
+      "XYC"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 10,
+          "combo": 1178
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1389.jpg?v=fbe1cf5722e64ed8",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1389.mp3?v=900529ff52045f48"
+  },
+  {
+    "id": 1390,
+    "name": "Sudden Appearance Image",
+    "artist": "Blacklolita",
+    "albumDate": "--",
+    "bpm": 170.0,
+    "duration": "02:01",
+    "charters": [
+      "无解"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 12,
+          "combo": 1898
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1390.jpg?v=f06cb3e0bef5c278",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1390.mp3?v=cffac742d1b32558"
+  },
+  {
+    "id": 1391,
+    "name": "8th Planet [Re-Search]",
+    "artist": "P4koo",
+    "albumDate": "--",
+    "bpm": 155.0,
+    "duration": "02:05",
+    "charters": [
+      "神馬 a.k.a asdwadsxc"
+    ],
+    "charts": [
+      {
+        "mode": "5K",
+        "mx": {
+          "level": 13,
+          "combo": 2029
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1391.jpg?v=90423dbed421a2bd",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1391.mp3?v=d27dbede3b2c63af"
+  },
+  {
+    "id": 1392,
+    "name": "观星",
+    "artist": "ATAS",
+    "albumDate": "--",
+    "bpm": 142.0,
+    "duration": "02:27",
+    "charters": [
+      "神馬 a.k.a asdwadsxc"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 9,
+          "combo": 1169
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1392.jpg?v=0e8cfd9836c20247",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1392.mp3?v=64b97b4147884808"
+  },
+  {
+    "id": 1393,
+    "name": "Wolf 1061",
+    "artist": "Xceon",
+    "albumDate": "--",
+    "bpm": 173.0,
+    "duration": "02:07",
+    "charters": [
+      "StarryNight01"
+    ],
+    "charts": [
+      {
+        "mode": "6K",
+        "hd": {
+          "level": 13,
+          "combo": 1551
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1393.jpg?v=93dc3f60dff33b07",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1393.mp3?v=d4b11bb00b8c3f57"
+  },
+  {
+    "id": 1394,
+    "name": "Beyond the Horizon",
+    "artist": "M2U",
+    "albumDate": "--",
+    "bpm": 128.0,
+    "duration": "02:13",
+    "charters": [
+      "神馬 a.k.a asdwadsxc"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 10,
+          "combo": 1282
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1394.jpg?v=4d56eff9c5b1626b",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1394.mp3?v=82b713e5c35be55b"
+  },
+  {
+    "id": 1395,
+    "name": "Yorugao",
+    "artist": "An & Ryunosuke Kudo",
+    "albumDate": "--",
+    "bpm": 182.0,
+    "duration": "02:11",
+    "charters": [
+      "Promiii"
+    ],
+    "charts": [
+      {
+        "mode": "5K",
+        "hd": {
+          "level": 11,
+          "combo": 1767
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1395.jpg?v=dd3a4ec9b49902f2",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1395.mp3?v=62c5c7e86b3c5b5c"
+  },
+  {
+    "id": 1396,
+    "name": "Mayflower",
+    "artist": "Plum",
+    "albumDate": "--",
+    "bpm": 180.0,
+    "duration": "02:28",
+    "charters": [
+      "FakeOx"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "mx": {
+          "level": 12,
+          "combo": 1735
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1396.jpg?v=f3946f4559f9a8bd",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1396.mp3?v=027457011d2a6ed8"
+  },
+  {
+    "id": 1397,
+    "name": "星光花园",
+    "artist": "vneld",
+    "albumDate": "--",
+    "bpm": 162.0,
+    "duration": "01:56",
+    "charters": [
+      "神馬 a.k.a asdwadsxc"
+    ],
+    "charts": [
+      {
+        "mode": "5K",
+        "nm": {
+          "level": 7,
+          "combo": 663
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1397.jpg?v=e88b70b07be3daf9",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1397.mp3?v=a14037bed4eae564"
+  },
+  {
+    "id": 1398,
+    "name": "夜明",
+    "artist": "HJLL",
+    "albumDate": "--",
+    "bpm": 150.0,
+    "duration": "03:36",
+    "charters": [
+      "XYC"
+    ],
+    "charts": [
+      {
+        "mode": "6K",
+        "mx": {
+          "level": 12,
+          "combo": 3385
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1398.jpg?v=92801f58d89916e2",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1398.mp3?v=3937e4a8ee45bf6e"
+  },
+  {
+    "id": 1399,
+    "name": "Ice Storm",
+    "artist": "Lindsey Stirling",
+    "albumDate": "--",
+    "bpm": 150.0,
+    "duration": "01:53",
+    "charters": [
+      "AsuraZ"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 10,
+          "combo": 1099
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1399.jpg?v=46c0c186d4e3d70f",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1399.mp3?v=228c4bdeb677074e"
+  },
+  {
+    "id": 1400,
+    "name": "初始之朝（はじまりの朝）",
+    "artist": "Foxtail-Grass Studio",
+    "albumDate": "--",
+    "bpm": 58.5,
+    "duration": "03:43",
+    "charters": [
+      "StarryNight01"
+    ],
+    "charts": [
+      {
+        "mode": "6K",
+        "ez": {
+          "level": 6,
+          "combo": 1248
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1400.jpg?v=18d325565be85be4",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1400.mp3?v=fd43e9cf53cff7b9"
   }
 ]
