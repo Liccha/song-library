@@ -399,8 +399,8 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 10,
-          "combo": 2026
+          "level": 11,
+          "combo": 1960
         }
       }
     ],
@@ -606,14 +606,14 @@
     "bpm": 174.0,
     "duration": "02:09",
     "charters": [
-      "亚克力之心"
+      "Bassor"
     ],
     "charts": [
       {
         "mode": "4K",
         "hd": {
-          "level": 9,
-          "combo": 1505
+          "level": 12,
+          "combo": 1691
         }
       }
     ],
@@ -659,8 +659,8 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 12,
-          "combo": 2326
+          "level": 14,
+          "combo": 1986
         }
       }
     ],
@@ -1061,8 +1061,8 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 12,
-          "combo": 1933
+          "level": 13,
+          "combo": 1855
         }
       }
     ],
@@ -1911,7 +1911,7 @@
         "mode": "4K",
         "hd": {
           "level": 12,
-          "combo": 1756
+          "combo": 1576
         }
       }
     ],
@@ -4247,7 +4247,7 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 11,
+          "level": 12,
           "combo": 1967
         }
       }
@@ -4507,7 +4507,7 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 11,
+          "level": 12,
           "combo": 3503
         }
       }
@@ -8966,8 +8966,8 @@
     "id": 316,
     "name": "Burn (Haocore mix)",
     "artist": "Nces/Daily天利",
-    "album": "极限挑战Vol.3",
-    "albumId": "48",
+    "album": "Monthly Event: 混音地带",
+    "albumId": "231",
     "albumDate": "2024-10-21",
     "bpm": 200.0,
     "duration": "02:24",
@@ -12086,10 +12086,10 @@
     "id": 430,
     "name": "iPhone (Metrognome Remix)",
     "artist": "Metrognome",
-    "album": "极限挑战Vol.5",
-    "albumId": "66",
+    "album": "Monthly Event: 混音地带",
+    "albumId": "231",
     "bpm": 138.0,
-    "duration": "03:20",
+    "duration": "03:18",
     "charters": [
       "唔好乱FIE"
     ],
@@ -12276,8 +12276,8 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 13,
-          "combo": 2179
+          "level": 10,
+          "combo": 1487
         }
       }
     ],
@@ -12310,7 +12310,10 @@
     "name": "Jingle Bell (ジングルベル)",
     "artist": "A-39/沙包P feat.初音未来",
     "nicknames": [
-      "术力口"
+      "术力口",
+      "Bassor",
+      "CreamTea",
+      "Liccha"
     ],
     "artistNick": "Vocaloid",
     "album": "下雪了，圣诞快乐",
@@ -12318,14 +12321,14 @@
     "bpm": 175.0,
     "duration": "02:47",
     "charters": [
-      "唔好乱FIE"
+      "testbot"
     ],
     "charts": [
       {
         "mode": "4K",
         "hd": {
-          "level": 13,
-          "combo": 2231
+          "level": 10,
+          "combo": 1487
         }
       }
     ],
@@ -14042,7 +14045,14 @@
         "mode": "5K",
         "hd": {
           "level": 13,
-          "combo": 2016
+          "combo": 1995
+        }
+      },
+      {
+        "mode": "6K",
+        "hd": {
+          "level": 14,
+          "combo": 2273
         }
       }
     ],
@@ -14234,8 +14244,8 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 11,
-          "combo": 1697
+          "level": 12,
+          "combo": 1633
         }
       }
     ],
@@ -18401,14 +18411,22 @@
     "bpm": 202.0,
     "duration": "02:23",
     "charters": [
-      "RhythmGO"
+      "Furina"
     ],
     "charts": [
       {
         "mode": "4K",
+        "ez": {
+          "level": 4,
+          "combo": 473
+        },
+        "nm": {
+          "level": 6,
+          "combo": 737
+        },
         "hd": {
           "level": 11,
-          "combo": 1945
+          "combo": 1567
         }
       }
     ],
@@ -20818,7 +20836,7 @@
           "combo": 1136
         },
         "hd": {
-          "level": 11,
+          "level": 10,
           "combo": 1384
         }
       }
@@ -24721,8 +24739,8 @@
     "id": 883,
     "name": "Kepler-452b",
     "artist": "周大仙",
-    "album": "常驻谱面联动Vol.3",
-    "albumId": "145",
+    "album": "常驻谱面联动Vol.3,星际漫游",
+    "albumId": "145,228",
     "bpm": 190.0,
     "duration": "02:11",
     "charters": [
@@ -28002,7 +28020,6 @@
     "id": 1010,
     "name": "Stray",
     "artist": "Feint",
-    "albumDate": "--",
     "bpm": 173.0,
     "duration": "01:55",
     "charters": [
@@ -28076,7 +28093,6 @@
     "id": 1012,
     "name": "Parousia",
     "artist": "xi",
-    "albumDate": "--",
     "bpm": 158.0,
     "duration": "02:14",
     "charters": [
@@ -31381,7 +31397,7 @@
       {
         "mode": "4K",
         "hd": {
-          "level": 11,
+          "level": 10,
           "combo": 1665
         }
       }
@@ -32280,7 +32296,6 @@
     "artist": "Street",
     "album": "工作日挑战Vol.15",
     "albumId": "190",
-    "albumDate": "--",
     "bpm": 190.0,
     "duration": "02:39",
     "charters": [
@@ -37310,7 +37325,9 @@
     "id": 1373,
     "name": "我最受欢迎",
     "artist": "矢島晶子",
-    "albumDate": "--",
+    "album": "Monthly Event: 20世纪动漫金曲",
+    "albumId": "226",
+    "albumDate": "2025-05-01",
     "bpm": 1641.0,
     "duration": "01:39",
     "charters": [
@@ -37332,7 +37349,9 @@
     "id": 1374,
     "name": "金鱼充满活力的警报!",
     "artist": "内田順子",
-    "albumDate": "--",
+    "album": "Monthly Event: 20世纪动漫金曲",
+    "albumId": "226",
+    "albumDate": "2025-05-01",
     "bpm": 145.1,
     "duration": "01:17",
     "charters": [
@@ -37354,7 +37373,9 @@
     "id": 1375,
     "name": "把爱夺回来!!",
     "artist": "Crystal King",
-    "albumDate": "--",
+    "album": "Monthly Event: 20世纪动漫金曲",
+    "albumId": "226",
+    "albumDate": "2025-05-01",
     "bpm": 160.0,
     "duration": "01:33",
     "charters": [
@@ -37376,7 +37397,9 @@
     "id": 1376,
     "name": "Break In2 The Nite",
     "artist": "m.o.v.e",
-    "albumDate": "--",
+    "album": "Monthly Event: 20世纪动漫金曲",
+    "albumId": "226",
+    "albumDate": "2025-05-01",
     "bpm": 130.0,
     "duration": "01:36",
     "charters": [
@@ -37398,7 +37421,9 @@
     "id": 1377,
     "name": "只注视着你",
     "artist": "大黒摩季",
-    "albumDate": "--",
+    "album": "Monthly Event: 20世纪动漫金曲",
+    "albumId": "226",
+    "albumDate": "2025-05-01",
     "bpm": 120.0,
     "duration": "02:29",
     "charters": [
@@ -37420,7 +37445,9 @@
     "id": 1378,
     "name": "Back on the Rocks",
     "artist": "Mega NRG Man",
-    "albumDate": "--",
+    "album": "Monthly Event: 20世纪动漫金曲",
+    "albumId": "226",
+    "albumDate": "2025-05-01",
     "bpm": 156.0,
     "duration": "02:22",
     "charters": [
@@ -37442,7 +37469,9 @@
     "id": 1379,
     "name": "献给你的罗曼蒂克",
     "artist": "橋本潮",
-    "albumDate": "--",
+    "album": "Monthly Event: 20世纪动漫金曲",
+    "albumId": "226",
+    "albumDate": "2025-05-01",
     "bpm": 159.68,
     "duration": "01:38",
     "charters": [
@@ -37464,7 +37493,9 @@
     "id": 1380,
     "name": "Starlight Factory",
     "artist": "ATAS",
-    "albumDate": "--",
+    "album": "Monthly Event: EZ2ON Vol.1",
+    "albumId": "227",
+    "albumDate": "2025-06-01",
     "bpm": 150.0,
     "duration": "02:17",
     "charters": [
@@ -37486,7 +37517,9 @@
     "id": 1381,
     "name": "Nothing Else",
     "artist": "KIEN",
-    "albumDate": "--",
+    "album": "Monthly Event: EZ2ON Vol.1",
+    "albumId": "227",
+    "albumDate": "2025-06-01",
     "bpm": 125.0,
     "duration": "02:22",
     "charters": [
@@ -37508,7 +37541,9 @@
     "id": 1382,
     "name": "Dement ~After Legend~",
     "artist": "Lunatic Sounds",
-    "albumDate": "--",
+    "album": "Monthly Event: EZ2ON Vol.1",
+    "albumId": "227",
+    "albumDate": "2025-06-01",
     "bpm": 210.0,
     "duration": "02:09",
     "charters": [
@@ -37530,7 +37565,9 @@
     "id": 1383,
     "name": "Stay 2022",
     "artist": "전준규",
-    "albumDate": "--",
+    "album": "Monthly Event: EZ2ON Vol.1",
+    "albumId": "227",
+    "albumDate": "2025-06-01",
     "bpm": 126.0,
     "duration": "02:22",
     "charters": [
@@ -37552,7 +37589,9 @@
     "id": 1384,
     "name": "A Site De La Rue",
     "artist": "STREME REVERIE",
-    "albumDate": "--",
+    "album": "Monthly Event: EZ2ON Vol.1",
+    "albumId": "227",
+    "albumDate": "2025-06-01",
     "bpm": 186.0,
     "duration": "02:09",
     "charters": [
@@ -37574,7 +37613,9 @@
     "id": 1385,
     "name": "The Future",
     "artist": "Remix Station",
-    "albumDate": "--",
+    "album": "Monthly Event: EZ2ON Vol.1",
+    "albumId": "227",
+    "albumDate": "2025-06-01",
     "bpm": 146.0,
     "duration": "01:30",
     "charters": [
@@ -37596,7 +37637,9 @@
     "id": 1386,
     "name": "WHEEL OF FIRE",
     "artist": "RAVEN@TION",
-    "albumDate": "--",
+    "album": "Monthly Event: EZ2ON Vol.1",
+    "albumId": "227",
+    "albumDate": "2025-06-01",
     "bpm": 180.0,
     "duration": "01:55",
     "charters": [
@@ -37618,7 +37661,9 @@
     "id": 1387,
     "name": "Enter The Universe",
     "artist": "GOTH",
-    "albumDate": "--",
+    "album": "Monthly Event: 星际漫游",
+    "albumId": "228",
+    "albumDate": "2025-07-01",
     "bpm": 162.0,
     "duration": "01:56",
     "charters": [
@@ -37640,7 +37685,9 @@
     "id": 1388,
     "name": "Interstellar Travel",
     "artist": "USAO",
-    "albumDate": "--",
+    "album": "Monthly Event: 星际漫游",
+    "albumId": "228",
+    "albumDate": "2025-07-01",
     "bpm": 180.0,
     "duration": "02:28",
     "charters": [
@@ -37662,7 +37709,9 @@
     "id": 1389,
     "name": "Programmed Universe",
     "artist": "kors k",
-    "albumDate": "--",
+    "album": "Monthly Event: 星际漫游",
+    "albumId": "228",
+    "albumDate": "2025-07-01",
     "bpm": 147.0,
     "duration": "01:51",
     "charters": [
@@ -37684,7 +37733,9 @@
     "id": 1390,
     "name": "Sudden Appearance Image",
     "artist": "Blacklolita",
-    "albumDate": "--",
+    "album": "Monthly Event: 星际漫游",
+    "albumId": "228",
+    "albumDate": "2025-07-01",
     "bpm": 170.0,
     "duration": "02:01",
     "charters": [
@@ -37706,7 +37757,9 @@
     "id": 1391,
     "name": "8th Planet [Re-Search]",
     "artist": "P4koo",
-    "albumDate": "--",
+    "album": "Monthly Event: 星际漫游",
+    "albumId": "228",
+    "albumDate": "2025-07-01",
     "bpm": 155.0,
     "duration": "02:05",
     "charters": [
@@ -37728,7 +37781,9 @@
     "id": 1392,
     "name": "观星",
     "artist": "ATAS",
-    "albumDate": "--",
+    "album": "Monthly Event: 星际漫游",
+    "albumId": "228",
+    "albumDate": "2025-07-01",
     "bpm": 142.0,
     "duration": "02:27",
     "charters": [
@@ -37750,7 +37805,9 @@
     "id": 1393,
     "name": "Wolf 1061",
     "artist": "Xceon",
-    "albumDate": "--",
+    "album": "Monthly Event: 星际漫游",
+    "albumId": "228",
+    "albumDate": "2025-07-01",
     "bpm": 173.0,
     "duration": "02:07",
     "charters": [
@@ -37772,7 +37829,9 @@
     "id": 1394,
     "name": "Beyond the Horizon",
     "artist": "M2U",
-    "albumDate": "--",
+    "album": "Monthly Event: 拥抱自然",
+    "albumId": "229",
+    "albumDate": "2025-08-01",
     "bpm": 128.0,
     "duration": "02:13",
     "charters": [
@@ -37794,7 +37853,9 @@
     "id": 1395,
     "name": "Yorugao",
     "artist": "An & Ryunosuke Kudo",
-    "albumDate": "--",
+    "album": "Monthly Event: 拥抱自然",
+    "albumId": "229",
+    "albumDate": "2025-08-01",
     "bpm": 182.0,
     "duration": "02:11",
     "charters": [
@@ -37816,7 +37877,9 @@
     "id": 1396,
     "name": "Mayflower",
     "artist": "Plum",
-    "albumDate": "--",
+    "album": "Monthly Event: 拥抱自然",
+    "albumId": "229",
+    "albumDate": "2025-08-01",
     "bpm": 180.0,
     "duration": "02:28",
     "charters": [
@@ -37838,7 +37901,9 @@
     "id": 1397,
     "name": "星光花园",
     "artist": "vneld",
-    "albumDate": "--",
+    "album": "Monthly Event: 拥抱自然",
+    "albumId": "229",
+    "albumDate": "2025-08-01",
     "bpm": 162.0,
     "duration": "01:56",
     "charters": [
@@ -37860,7 +37925,9 @@
     "id": 1398,
     "name": "夜明",
     "artist": "HJLL",
-    "albumDate": "--",
+    "album": "Monthly Event: 拥抱自然",
+    "albumId": "229",
+    "albumDate": "2025-08-01",
     "bpm": 150.0,
     "duration": "03:36",
     "charters": [
@@ -37882,7 +37949,9 @@
     "id": 1399,
     "name": "Ice Storm",
     "artist": "Lindsey Stirling",
-    "albumDate": "--",
+    "album": "Monthly Event: 拥抱自然",
+    "albumId": "229",
+    "albumDate": "2025-08-01",
     "bpm": 150.0,
     "duration": "01:53",
     "charters": [
@@ -37904,7 +37973,9 @@
     "id": 1400,
     "name": "初始之朝（はじまりの朝）",
     "artist": "Foxtail-Grass Studio",
-    "albumDate": "--",
+    "album": "Monthly Event: 拥抱自然",
+    "albumId": "229",
+    "albumDate": "2025-08-01",
     "bpm": 58.5,
     "duration": "03:43",
     "charters": [
@@ -37926,7 +37997,9 @@
     "id": 1401,
     "name": "Identity Part 4",
     "artist": "SHK",
-    "albumDate": "--",
+    "album": "O2Jam Vol.6",
+    "albumId": "230",
+    "albumDate": "2025-09-01",
     "bpm": 140.0,
     "duration": "01:53",
     "charters": [
@@ -37948,7 +38021,9 @@
     "id": 1402,
     "name": "Earth Quake",
     "artist": "KAZE.o2SE",
-    "albumDate": "--",
+    "album": "O2Jam Vol.6",
+    "albumId": "230",
+    "albumDate": "2025-09-01",
     "bpm": 150.0,
     "duration": "03:11",
     "charters": [
@@ -37970,7 +38045,9 @@
     "id": 1403,
     "name": "死月",
     "artist": "SHK",
-    "albumDate": "--",
+    "album": "O2Jam Vol.6",
+    "albumId": "230",
+    "albumDate": "2025-09-01",
     "bpm": 160.0,
     "duration": "02:47",
     "charters": [
@@ -37992,7 +38069,9 @@
     "id": 1404,
     "name": "Sunny Day",
     "artist": "Rakon",
-    "albumDate": "--",
+    "album": "O2Jam Vol.6",
+    "albumId": "230",
+    "albumDate": "2025-09-01",
     "bpm": 138.0,
     "duration": "02:16",
     "charters": [
@@ -38014,7 +38093,9 @@
     "id": 1405,
     "name": "Super Stylin'",
     "artist": "Warak",
-    "albumDate": "--",
+    "album": "O2Jam Vol.6",
+    "albumId": "230",
+    "albumDate": "2025-09-01",
     "bpm": 146.0,
     "duration": "02:30",
     "charters": [
@@ -38029,14 +38110,16 @@
         }
       }
     ],
-    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1405.jpg?v=5fdb8adc21d35689",
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1405.jpeg?v=a486593226558b93",
     "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1405.mp3?v=3df081dc6aa74a5e"
   },
   {
     "id": 1406,
     "name": "Open Your Mind",
     "artist": "Red Pulse",
-    "albumDate": "--",
+    "album": "O2Jam Vol.6",
+    "albumId": "230",
+    "albumDate": "2025-09-01",
     "bpm": 144.0,
     "duration": "02:12",
     "charters": [
@@ -38058,7 +38141,9 @@
     "id": 1407,
     "name": "CLOSER",
     "artist": "FE",
-    "albumDate": "--",
+    "album": "O2Jam Vol.6",
+    "albumId": "230",
+    "albumDate": "2025-09-01",
     "bpm": 132.0,
     "duration": "02:15",
     "charters": [
@@ -38080,7 +38165,9 @@
     "id": 1408,
     "name": "Intersect Thunderbolt-Remix",
     "artist": "埼玉最終兵器",
-    "albumDate": "--",
+    "album": "Monthly Event: 混音地带",
+    "albumId": "231",
+    "albumDate": "2025-10-01",
     "bpm": 250.0,
     "duration": "02:11",
     "charters": [
@@ -38095,7 +38182,623 @@
         }
       }
     ],
-    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1408.jpg?v=4e3662fbf7223329",
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1408.jpeg?v=a4a416b6fc41a87f",
     "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1408.mp3?v=09fe0c8d2964e820"
+  },
+  {
+    "id": 1409,
+    "name": "VERTeX (rintaro soma deconstructed remix)",
+    "artist": "Hiro/rintaro soma",
+    "album": "Monthly Event: 混音地带",
+    "albumId": "231",
+    "albumDate": "2025-10-01",
+    "bpm": 158.0,
+    "duration": "02:25",
+    "charters": [
+      "神馬 a.k.a asdwadsxc"
+    ],
+    "charts": [
+      {
+        "mode": "5K",
+        "hd": {
+          "level": 13,
+          "combo": 1760
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1409.jpg?v=733fbdbc60c9211d",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1409.mp3?v=cfc07c06dcf2a4b8"
+  },
+  {
+    "id": 1410,
+    "name": "Oneway hwy. (ESAI Remix)",
+    "artist": "BlackY feat. Risa Yuzuki remixed by ESAI",
+    "album": "Monthly Event: 混音地带",
+    "albumId": "231",
+    "albumDate": "2025-10-01",
+    "bpm": 128.0,
+    "duration": "02:05",
+    "charters": [
+      "Furina"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 8,
+          "combo": 864
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1410.jpg?v=b90e1c0bc0138ca9",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1410.mp3?v=257fe79ace1d135a"
+  },
+  {
+    "id": 1411,
+    "name": "须弥 (AT Master Remix)",
+    "artist": "AT Master",
+    "album": "Monthly Event: 混音地带",
+    "albumId": "231",
+    "albumDate": "2025-10-01",
+    "bpm": 150.0,
+    "duration": "02:08",
+    "charters": [
+      "[Origami]"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 11,
+          "combo": 1713
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1411.jpg?v=0bb71b518356d465",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1411.mp3?v=8cfac9fe448c08f0"
+  },
+  {
+    "id": 1412,
+    "name": "Tomorrow Perfume (tpz Despair Remix)",
+    "artist": "t+pazolite",
+    "album": "Monthly Event: 混音地带",
+    "albumId": "231",
+    "albumDate": "2025-10-01",
+    "bpm": 170.0,
+    "duration": "01:59",
+    "charters": [
+      "无解"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 12,
+          "combo": 1510
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1412.jpg?v=c26c19306f754ee0",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1412.mp3?v=25cbeadcec9a8cf2"
+  },
+  {
+    "id": 1413,
+    "name": "Caliburne ~Story of the Legendary sword~",
+    "artist": "Project Grimoire",
+    "album": "Monthly Event: 混音地带",
+    "albumId": "231",
+    "albumDate": "2025-10-01",
+    "bpm": 190.0,
+    "duration": "02:23",
+    "charters": [
+      "FakeOx"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 11,
+          "combo": 2131
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1413.jpg?v=c762e16ee383aeec",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1413.mp3?v=a3ff514cf6d09308"
+  },
+  {
+    "id": 1414,
+    "name": "P-qoq",
+    "artist": "owl＊tree",
+    "album": "Monthly Event: maimai Vol.1",
+    "albumId": "232",
+    "albumDate": "2025-11-01",
+    "bpm": 175.0,
+    "duration": "02:11",
+    "charters": [
+      "神馬 a.k.a asdwadsxc"
+    ],
+    "charts": [
+      {
+        "mode": "5K",
+        "hd": {
+          "level": 11,
+          "combo": 1724
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1414.jpg?v=d7d01e2731aabfc5",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1414.mp3?v=d64b97b529871781"
+  },
+  {
+    "id": 1415,
+    "name": "四月の雨",
+    "artist": "cubesato",
+    "album": "Monthly Event: maimai Vol.1",
+    "albumId": "232",
+    "albumDate": "2025-11-01",
+    "bpm": 158.0,
+    "duration": "02:07",
+    "charters": [
+      "AnChenOwO"
+    ],
+    "charts": [
+      {
+        "mode": "5K",
+        "hd": {
+          "level": 11,
+          "combo": 1494
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1415.jpg?v=d9f7e3c38c1ce289",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1415.mp3?v=acff338cad8243cc"
+  },
+  {
+    "id": 1416,
+    "name": "BLACK SWAN",
+    "artist": "ぺのれり",
+    "album": "Monthly Event: maimai Vol.1",
+    "albumId": "232",
+    "albumDate": "2025-11-01",
+    "bpm": 201.0,
+    "duration": "02:15",
+    "charters": [
+      "AsuraZ"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 11,
+          "combo": 1992
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1416.jpg?v=f4d11a63bfbb27b0",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1416.mp3?v=a370e9b99c53a9e1"
+  },
+  {
+    "id": 1417,
+    "name": "Latent Kingdom",
+    "artist": "Laur vs 大国奏音",
+    "album": "Monthly Event: maimai Vol.1",
+    "albumId": "232",
+    "albumDate": "2025-11-01",
+    "bpm": 201.0,
+    "duration": "02:44",
+    "charters": [
+      "风翎"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "mx": {
+          "level": 13,
+          "combo": 2808
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1417.jpg?v=ee1d70e4b7559e5d",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1417.mp3?v=a1f8d3fee618c5db"
+  },
+  {
+    "id": 1418,
+    "name": "宵の鳥",
+    "artist": "n.k feat.影缝英",
+    "album": "Monthly Event: maimai Vol.1",
+    "albumId": "232",
+    "albumDate": "2025-11-01",
+    "bpm": 145.0,
+    "duration": "02:31",
+    "charters": [
+      "Qzaitang"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 10,
+          "combo": 1977
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1418.jpg?v=051dae5728b8689d",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1418.mp3?v=19d0d49444ef29cf"
+  },
+  {
+    "id": 1419,
+    "name": "白矮星（White Dwarf）",
+    "artist": "Jun Kuroda",
+    "bpm": 183.0,
+    "duration": "01:57",
+    "charters": [
+      "CruX"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 9,
+          "combo": 1247
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1419.jpg?v=b6c923dbf4373748",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1419.mp3?v=d77795bf692e8a0d"
+  },
+  {
+    "id": 1420,
+    "name": "Redshift",
+    "artist": "technoplanet",
+    "album": "Monthly Event: 经典再现",
+    "albumId": "233",
+    "albumDate": "2026-12-02",
+    "bpm": 190.0,
+    "duration": "02:06",
+    "charters": [
+      "FakeOx"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "mx": {
+          "level": 13,
+          "combo": 1996
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1420.jpg?v=336e6ba0bb039aa5",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1420.mp3?v=8371977c59eead42"
+  },
+  {
+    "id": 1421,
+    "name": "LUV CAN SAVE U",
+    "artist": "HIDEKI NAGANUMA",
+    "album": "Monthly Event: 经典再现",
+    "albumId": "233",
+    "albumDate": "2026-12-02",
+    "bpm": 140.0,
+    "duration": "02:07",
+    "charters": [
+      "AnChenOwO"
+    ],
+    "charts": [
+      {
+        "mode": "5K",
+        "hd": {
+          "level": 10,
+          "combo": 1429
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1421.jpg?v=2a5b2c912d194060",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1421.mp3?v=926f626a35fea1ab"
+  },
+  {
+    "id": 1422,
+    "name": "ETERNAL:DREAMER",
+    "artist": "Morimori Atsushi vs. uma",
+    "album": "Monthly Event: 经典再现",
+    "albumId": "233",
+    "albumDate": "2026-12-02",
+    "bpm": 128.0,
+    "duration": "02:10",
+    "charters": [
+      "AsuraZ"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 10,
+          "combo": 1151
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1422.jpg?v=3beb884a326d458c",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1422.mp3?v=5e0508c770c56350"
+  },
+  {
+    "id": 1423,
+    "name": "Pale Garden",
+    "artist": "Dirty Androids",
+    "album": "Monthly Event: 经典再现",
+    "albumId": "233",
+    "albumDate": "2026-12-02",
+    "bpm": 160.0,
+    "duration": "02:07",
+    "charters": [
+      "StarryNight01"
+    ],
+    "charts": [
+      {
+        "mode": "6K",
+        "mx": {
+          "level": 14,
+          "combo": 2566
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1423.jpg?v=e10807db44c26aee",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1423.mp3?v=0828bf47c605bbb6"
+  },
+  {
+    "id": 1424,
+    "name": "しとしとと",
+    "artist": "t+pazolite",
+    "album": "Monthly Event: 经典再现",
+    "albumId": "233",
+    "albumDate": "2026-12-02",
+    "bpm": 215.0,
+    "duration": "02:26",
+    "charters": [
+      "Liccha"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 12,
+          "combo": 1895
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1424.jpg?v=3c5513068ce6376d",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1424.mp3?v=4a777d9cc74f1242"
+  },
+  {
+    "id": 1425,
+    "name": "Speedrun",
+    "artist": "Ace Aura & Skybreak",
+    "album": "Monthly Event: 经典再现",
+    "albumId": "233",
+    "albumDate": "2026-12-02",
+    "bpm": 150.0,
+    "duration": "02:37",
+    "charters": [
+      "ryMx_"
+    ],
+    "charts": [
+      {
+        "mode": "5K",
+        "hd": {
+          "level": 10,
+          "combo": 2102
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1425.jpg?v=e2db6f3e727da1ef",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1425.mp3?v=0b6dc04da98ad5fe"
+  },
+  {
+    "id": 1426,
+    "name": "Kaputale(Live Version)",
+    "artist": "OverNote'",
+    "album": "Monthly Event: 经典再现",
+    "albumId": "233",
+    "albumDate": "2026-12-02",
+    "bpm": 190.0,
+    "duration": "02:28",
+    "charters": [
+      "[Origami]"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 13,
+          "combo": 2009
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1426.jpg?v=87b0b6e913d7e42d",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1426.mp3?v=7e7a21201ac4eedd"
+  },
+  {
+    "id": 1427,
+    "name": "Adrenaline",
+    "artist": "Zedd",
+    "album": "Monthly Event: 经典再现",
+    "albumId": "233",
+    "albumDate": "2026-12-02",
+    "bpm": 128.0,
+    "duration": "02:19",
+    "charters": [
+      "无解"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 12,
+          "combo": 1333
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1427.jpg?v=0aa814fdcbd50978",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1427.mp3?v=1a5ed1cc0f1f5f88"
+  },
+  {
+    "id": 1428,
+    "name": "OTTAMA GAZER",
+    "artist": "MYUKKE.",
+    "album": "超级电子乐 Vol.5",
+    "albumId": "234",
+    "albumDate": "2026-12-09",
+    "bpm": 170.0,
+    "duration": "02:18",
+    "charters": [
+      "Liccha"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 11,
+          "combo": 1904
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1428.jpg?v=b127a33dec28ff20",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1428.mp3?v=a08dffeaeb64c8b7"
+  },
+  {
+    "id": 1429,
+    "name": "Platinum",
+    "artist": "jioyi",
+    "album": "超级电子乐 Vol.5",
+    "albumId": "234",
+    "albumDate": "2026-12-09",
+    "bpm": 182.0,
+    "duration": "02:16",
+    "charters": [
+      "CruX"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 12,
+          "combo": 1762
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1429.jpg?v=6689f6515a96199c",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1429.mp3?v=0745c8ce4a5f61fb"
+  },
+  {
+    "id": 1430,
+    "name": "Blue Eyes",
+    "artist": "清水达也",
+    "album": "超级电子乐 Vol.5",
+    "albumId": "234",
+    "albumDate": "2026-12-09",
+    "bpm": 151.0,
+    "duration": "01:59",
+    "charters": [
+      "Rovs"
+    ],
+    "charts": [
+      {
+        "mode": "5K",
+        "hd": {
+          "level": 12,
+          "combo": 1766
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1430.jpg?v=ee534ef979f6d3a9",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1430.mp3?v=6644254cdbdf362a"
+  },
+  {
+    "id": 1431,
+    "name": "Renatus",
+    "artist": "Soleily",
+    "album": "超级电子乐 Vol.5",
+    "albumId": "234",
+    "albumDate": "2026-12-09",
+    "bpm": 182.0,
+    "duration": "03:57",
+    "charters": [
+      "Rovs"
+    ],
+    "charts": [
+      {
+        "mode": "5K",
+        "hd": {
+          "level": 14,
+          "combo": 4760
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1431.jpg?v=47f8091f8fa661ae",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1431.mp3?v=7c97cd83957d2bc7"
+  },
+  {
+    "id": 1432,
+    "name": "Ardat's Covenant",
+    "artist": "云幻",
+    "album": "超级电子乐 Vol.5",
+    "albumId": "234",
+    "albumDate": "2026-12-09",
+    "bpm": 170.0,
+    "duration": "02:22",
+    "charters": [
+      "云幻"
+    ],
+    "charts": [
+      {
+        "mode": "5K",
+        "hd": {
+          "level": 14,
+          "combo": 3047
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1432.jpg?v=5b111b947b2eecfe",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1432.mp3?v=69ae1d30a7b457d7"
+  },
+  {
+    "id": 1433,
+    "name": "time limit (ft. mopearound)",
+    "artist": "xaev&mopearound",
+    "albumDate": "2026-12-10",
+    "bpm": 153.0,
+    "duration": "03:55",
+    "charters": [
+      "凌云归故里 & 泡沫奶茶"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 12,
+          "combo": 2652
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1433.jpg?v=77e2b09f6722dd5e",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1433.mp3?v=10455c2ce07c47e9"
+  },
+  {
+    "id": 1434,
+    "name": "Bar Do Thos Grol",
+    "artist": "Massive New Krew",
+    "bpm": 200.0,
+    "duration": "03:57",
+    "charters": [
+      "Bassor"
+    ],
+    "charts": [
+      {
+        "mode": "4K",
+        "hd": {
+          "level": 14,
+          "combo": 4489
+        }
+      }
+    ],
+    "cover": "https://raw.githubusercontent.com/Liccha/song-library/master/covers/1434.jpg?v=a1cc56c9522a9cbb",
+    "preview": "https://raw.githubusercontent.com/Liccha/song-library/master/previews/1434.mp3?v=c175bfabc09ce2fc"
   }
 ]
